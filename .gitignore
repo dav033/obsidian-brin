@@ -1,0 +1,9 @@
+# Basura del sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporales
+*.tmp
+*.temp
+*~
